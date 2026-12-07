@@ -3,7 +3,7 @@
 #define CONTACT_CONTROL_DYNAMICS_BETA_H_
 
 #include <eigen3/Eigen/Dense>
-Eigen::Matrix<double, 30, 1> initialize_beta() {
+inline Eigen::Matrix<double, 30, 1> initialize_beta() {
     Eigen::Matrix<double, 30, 1> beta;
     beta << 1.004634727453089932e-01,
     5.797620806000000071e-01,

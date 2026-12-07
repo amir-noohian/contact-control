@@ -15,8 +15,8 @@
 #include <cmath>
 
 // Function Definitions
-void calculate_W(const double q[4], const double dq[4],
-                 const double ddq[4], double W[120])
+inline void calculate_W(const double q[4], const double dq[4],
+                        const double ddq[4], double W[120])
 {
     static const signed char Pb[1440] = {
         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
@@ -561,9 +561,9 @@ void calculate_W(const double q[4], const double dq[4],
 }
 
 
-Eigen::MatrixXd calculate_W_eigen(const Eigen::VectorXd& q,
-                                  const Eigen::VectorXd& dq,
-                                  const Eigen::VectorXd& ddq) {
+inline Eigen::MatrixXd calculate_W_eigen(const Eigen::VectorXd& q,
+                                         const Eigen::VectorXd& dq,
+                                         const Eigen::VectorXd& ddq) {
     // Ensure input size is 4
     assert(q.size() == 4 && dq.size() == 4 && ddq.size() == 4);
 
